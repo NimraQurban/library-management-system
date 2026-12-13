@@ -2,3 +2,4 @@
 102, Software Engineering, Available
 103, Database Systems, Issued
 104, Computer Networks, Available
+105, Python Programming, Available
